@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">रथ</string>
+    <string name="notification_channel_name">Playback</string>
+    <string name="notification_channel_desc">Local media playback controls for रथ</string>
+</resources>
